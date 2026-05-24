@@ -1,0 +1,140 @@
+.product-image {
+  width: 100%;
+  height: 500rpx;
+  background: #f0f0f0;
+  margin-bottom: 20rpx;
+}
+
+.product-image image {
+  width: 100%;
+  height: 100%;
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 120rpx;
+}
+
+.product-name {
+  font-size: 34rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.product-category {
+  font-size: 24rpx;
+  color: #FF7A00;
+  background: rgba(255, 122, 0, 0.1);
+  display: inline-block;
+  padding: 6rpx 16rpx;
+  border-radius: 4rpx;
+  margin-bottom: 20rpx;
+}
+
+.product-price {
+  margin-bottom: 12rpx;
+}
+
+.price-symbol {
+  color: #e74c3c;
+  font-size: 28rpx;
+}
+
+.price-value {
+  color: #e74c3c;
+  font-size: 48rpx;
+  font-weight: 700;
+}
+
+.price-unit {
+  color: #999;
+  font-size: 24rpx;
+}
+
+.product-stock {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.low-stock { color: #e74c3c; }
+.no-stock { color: #ccc; }
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 500;
+  margin-bottom: 16rpx;
+}
+
+.product-desc {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+}
+
+.qty-btn {
+  width: 70rpx;
+  height: 70rpx;
+  border: 2rpx solid #e0e0e0;
+  border-radius: 8rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  color: #333;
+}
+
+.qty-btn.disabled {
+  color: #ccc;
+  background: #f5f5f5;
+}
+
+.qty-input {
+  width: 120rpx;
+  height: 70rpx;
+  text-align: center;
+  font-size: 30rpx;
+  margin: 0 16rpx;
+  border: 2rpx solid #e0e0e0;
+  border-radius: 8rpx;
+}
+
+.action-bar {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 30rpx;
+  padding-bottom: 40rpx;
+}
+
+.btn-add, .btn-buy {
+  flex: 1;
+  margin: 0;
+  height: 90rpx;
+  line-height: 90rpx;
+  font-size: 30rpx;
+  border-radius: 12rpx;
+}
+
+.btn-add {
+  background: #fff;
+  color: #FF7A00;
+  border: 2rpx solid #FF7A00;
+}
+
+.btn-buy {
+  background: #FF7A00;
+  border: none;
+}
+
+.loading {
+  text-align: center;
+  padding: 200rpx 0;
+  color: #999;
+}

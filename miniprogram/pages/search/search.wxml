@@ -1,0 +1,37 @@
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <input
+      class="search-input"
+      placeholder="输入商品名称搜索..."
+      value="{{keyword}}"
+      bindinput="onSearchInput"
+      bindconfirm="onSearchConfirm"
+      confirm-type="search"
+    />
+    <button class="search-btn" bindtap="onSearch">搜索</button>
+  </view>
+
+  <!-- 搜索结果 -->
+  <view wx:if="{{loading}}" class="loading">搜索中...</view>
+
+  <view wx:elif="{{searched && products.length === 0}}" class="empty-state">
+    <text style="font-size: 80rpx;">🔍</text>
+    <text>未找到相关商品</text>
+  </view>
+
+  <view wx:elif="{{searched && products.length > 0}}">
+    <view class="result-count">找到 {{products.length}} 个商品</view>
+    <product-card
+      wx:for="{{products}}"
+      wx:key="_id"
+      product="{{item}}"
+      bind:tap="onProductTap"
+      bind:addtocart="onAddToCart"
+    />
+  </view>
+
+  <view wx:if="{{!searched}}" class="search-hint">
+    <text>在上方输入商品名称进行搜索</text>
+  </view>
+</view>

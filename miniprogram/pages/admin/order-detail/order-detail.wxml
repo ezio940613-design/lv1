@@ -1,0 +1,56 @@
+<view class="container" wx:if="{{order}}">
+  <view class="card status-card">
+    <view class="order-status-row">
+      <text class="os-label">订单状态</text>
+      <text class="tag {{order.statusTag}}">{{order.statusText}}</text>
+    </view>
+    <view class="order-id">订单号: {{order._id}}</view>
+    <view class="order-time">下单时间: {{order.createTime}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">客户信息</view>
+    <view class="info-row">
+      <text class="info-label">姓名</text>
+      <text class="info-value">{{order.customerName}}</text>
+    </view>
+    <view class="info-row">
+      <text class="info-label">手机</text>
+      <text class="info-value">{{order.customerPhone}}</text>
+    </view>
+    <view class="info-row" wx:if="{{order.remark}}">
+      <text class="info-label">备注</text>
+      <text class="info-value">{{order.remark}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">商品明细</view>
+    <view class="detail-item" wx:for="{{order.items}}" wx:key="productId">
+      <view class="di-name">{{item.name}}</view>
+      <view class="di-info">
+        <text class="di-price">{{item.priceText}}</text>
+        <text class="di-subtotal">{{item.subtotal}}</text>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <view class="total-row">
+      <text class="total-label">合计</text>
+      <text class="total-amount">{{order.totalAmountText}}</text>
+    </view>
+  </view>
+
+  <view class="actions" wx:if="{{statusActions.length > 0}}">
+    <button
+      wx:for="{{statusActions}}"
+      wx:key="status"
+      class="action-btn {{item.cls}}"
+      data-status="{{item.status}}"
+      data-label="{{item.label}}"
+      bindtap="onStatusChange"
+      loading="{{updating}}"
+    >{{item.label}}</button>
+  </view>
+</view>
+
+<view wx:else class="loading">加载中...</view>

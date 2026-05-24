@@ -1,0 +1,135 @@
+.status-card {
+  text-align: center;
+}
+
+.order-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20rpx;
+  margin-bottom: 12rpx;
+}
+
+.os-label {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.order-id {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 6rpx;
+}
+
+.order-time {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 20rpx;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  padding: 12rpx 0;
+}
+
+.info-label {
+  width: 120rpx;
+  font-size: 26rpx;
+  color: #999;
+}
+
+.info-value {
+  font-size: 28rpx;
+}
+
+.detail-item {
+  padding: 16rpx 0;
+}
+
+.di-name {
+  font-size: 28rpx;
+  margin-bottom: 8rpx;
+}
+
+.di-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.di-price {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.di-subtotal {
+  font-size: 26rpx;
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total-label {
+  font-size: 30rpx;
+  font-weight: 500;
+}
+
+.total-amount {
+  font-size: 40rpx;
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+.actions {
+  margin-top: 40rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.action-btn {
+  width: 100%;
+  height: 80rpx;
+  line-height: 80rpx;
+  font-size: 30rpx;
+  border-radius: 12rpx;
+  border: none;
+  margin: 0;
+}
+
+.btn-confirm {
+  background: #FF7A00;
+  color: #fff;
+}
+
+.btn-cancel {
+  background: #fff;
+  color: #e74c3c;
+  border: 2rpx solid #e74c3c;
+}
+
+.btn-ship {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-complete {
+  background: #FF7A00;
+  color: #fff;
+}
+
+.loading {
+  text-align: center;
+  padding: 200rpx 0;
+  color: #999;
+}

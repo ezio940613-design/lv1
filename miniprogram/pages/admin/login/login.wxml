@@ -1,0 +1,22 @@
+<view class="login-container">
+  <view class="login-card">
+    <view class="login-icon">🔐</view>
+    <view class="login-title">仓库管理登录</view>
+    <view class="login-desc">请输入管理密码进入后台</view>
+
+    <view class="form-group">
+      <input
+        class="form-input password-input"
+        type="password"
+        placeholder="请输入管理密码"
+        value="{{password}}"
+        bindinput="onPasswordInput"
+        bindconfirm="onLogin"
+      />
+    </view>
+
+    <button class="btn-primary login-btn" bindtap="onLogin" loading="{{loading}}">
+      {{loading ? '验证中...' : '登录'}}
+    </button>
+  </view>
+</view>

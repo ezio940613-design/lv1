@@ -1,0 +1,65 @@
+<view class="container">
+  <!-- 商品图片 -->
+  <view class="form-group">
+    <view class="form-label">商品图片</view>
+    <view class="image-area">
+      <image wx:if="{{imageTempPath}}" class="preview-image" src="{{imageTempPath}}" mode="aspectFill" />
+      <image wx:elif="{{form.image}}" class="preview-image" src="{{form.image}}" mode="aspectFill" />
+      <view wx:else class="image-empty" bindtap="onChooseImage">📷 点击拍照/选择图片</view>
+      <view wx:if="{{imageTempPath || form.image}}" class="image-actions">
+        <text class="img-action" bindtap="onChooseImage">更换</text>
+        <text class="img-action img-remove" bindtap="onRemoveImage">移除</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 商品名称 -->
+  <view class="form-group">
+    <view class="form-label">商品名称 <text class="required">*</text></view>
+    <input class="form-input" placeholder="请输入商品名称" value="{{form.name}}" bindinput="onNameInput" />
+  </view>
+
+  <!-- 分类 -->
+  <view class="form-group">
+    <view class="form-label">分类 <text class="required">*</text></view>
+    <input class="form-input" placeholder="输入或点选下方分类" value="{{form.category}}" bindinput="onCategoryInput" />
+    <view class="category-chips">
+      <view
+        class="chip {{form.category === item ? 'chip-active' : ''}}"
+        wx:for="{{categories}}"
+        wx:key="*this"
+        data-cat="{{item}}"
+        bindtap="onCategoryChipTap"
+      >{{item}}</view>
+    </view>
+  </view>
+
+  <!-- 价格和单位 -->
+  <view class="form-row">
+    <view class="form-group" style="flex: 1; margin-right: 20rpx;">
+      <view class="form-label">单价 <text class="required">*</text></view>
+      <input class="form-input" type="digit" placeholder="0.00" value="{{form.price}}" bindinput="onPriceInput" />
+    </view>
+    <view class="form-group" style="width: 200rpx;">
+      <view class="form-label">单位</view>
+      <input class="form-input" placeholder="个/箱/kg" value="{{form.unit}}" bindinput="onUnitInput" />
+    </view>
+  </view>
+
+  <!-- 库存 -->
+  <view class="form-group">
+    <view class="form-label">库存数量 <text class="required">*</text></view>
+    <input class="form-input" type="number" placeholder="0" value="{{form.stock}}" bindinput="onStockInput" />
+  </view>
+
+  <!-- 描述 -->
+  <view class="form-group">
+    <view class="form-label">商品描述</view>
+    <textarea class="form-textarea" placeholder="请输入商品描述（选填）" value="{{form.description}}" bindinput="onDescInput" />
+  </view>
+
+  <!-- 保存按钮 -->
+  <button class="btn-primary save-btn" bindtap="onSave" loading="{{saving}}">
+    {{saving ? '保存中...' : (isEdit ? '保存修改' : '添加商品')}}
+  </button>
+</view>

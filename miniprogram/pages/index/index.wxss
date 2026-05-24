@@ -1,0 +1,41 @@
+.category-bar {
+  white-space: nowrap;
+  padding: 20rpx 0;
+  margin-bottom: 10rpx;
+}
+
+.category-item {
+  display: inline-block;
+  padding: 12rpx 30rpx;
+  margin-right: 16rpx;
+  background: #fff;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #666;
+  border: 2rpx solid #e0e0e0;
+  transition: all 0.2s;
+}
+
+.category-item.active {
+  background: #FF7A00;
+  color: #fff;
+  border-color: #FF7A00;
+}
+
+.admin-entry {
+  margin-top: 40rpx;
+  padding: 30rpx 0;
+  text-align: center;
+}
+
+.admin-entry text {
+  color: #999;
+  font-size: 24rpx;
+  text-decoration: underline;
+}
+
+.loading {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}

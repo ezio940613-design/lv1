@@ -1,0 +1,25 @@
+<view class="product-card" bindtap="onTap">
+  <view class="card-image" wx:if="{{product.image}}">
+    <image src="{{product.image}}" mode="aspectFill" />
+  </view>
+  <view class="card-image card-image-placeholder" wx:else>
+    <text class="placeholder-icon">📦</text>
+  </view>
+  <view class="card-body">
+    <view class="product-name">{{product.name}}</view>
+    <view class="product-meta">
+      <text class="product-category">{{product.category}}</text>
+      <text class="product-stock" wx:if="{{product.stock <= 10}}">库存紧张: {{product.stock}}{{product.unit}}</text>
+    </view>
+    <view class="card-bottom">
+      <view class="product-price">
+        <text class="price-symbol">Y</text>
+        <text class="price-value">{{product.price}}</text>
+        <text class="price-unit">/{{product.unit}}</text>
+      </view>
+      <view class="cart-btn" wx:if="{{showCartBtn}}" catchtap="onAddToCart">
+        <text>+ 加入</text>
+      </view>
+    </view>
+  </view>
+</view>

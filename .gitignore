@@ -1,0 +1,21 @@
+# WeChat Mini Program
+miniprogram_npm/
+node_modules/
+project.private.config.json
+miniprogram/project.private.config.json
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Claude
+.claude/
+
+# WeChat DevTools
+.wechat_devtools/

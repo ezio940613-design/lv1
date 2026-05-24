@@ -1,0 +1,52 @@
+<view class="container">
+  <view wx:if="{{isEmpty}}" class="empty-state">
+    <text style="font-size: 80rpx;">🛒</text>
+    <text>购物车是空的</text>
+    <text style="font-size: 24rpx; color: #ccc; margin-top: 10rpx;">快去首页看看商品吧~</text>
+  </view>
+
+  <view wx:else>
+    <view class="cart-list">
+      <view class="cart-item" wx:for="{{cart}}" wx:key="_id">
+        <view class="item-info">
+          <view class="item-name">{{item.name}}</view>
+          <view class="item-price">Y{{item.price}} / {{item.unit}}</view>
+        </view>
+        <view class="item-quantity">
+          <view class="qty-control">
+            <view
+              class="qty-btn"
+              data-index="{{index}}"
+              data-action="minus"
+              bindtap="onQuantityChange"
+            >-</view>
+            <text class="qty-value">{{item.quantity}}</text>
+            <view
+              class="qty-btn"
+              data-index="{{index}}"
+              data-action="plus"
+              bindtap="onQuantityChange"
+            >+</view>
+          </view>
+        </view>
+        <view class="item-subtotal">
+          <text class="subtotal-text">{{item.subtotal}}</text>
+        </view>
+        <view class="item-remove" data-index="{{index}}" bindtap="onRemoveItem">
+          <text>x</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="checkout-bar">
+      <view class="checkout-info">
+        <text class="checkout-label">合计: </text>
+        <text class="checkout-amount">{{totalAmount}}</text>
+      </view>
+      <view class="checkout-actions">
+        <button class="btn-outline clear-btn" bindtap="onClearCart">清空</button>
+        <button class="btn-primary submit-btn" bindtap="onSubmit">去结算</button>
+      </view>
+    </view>
+  </view>
+</view>

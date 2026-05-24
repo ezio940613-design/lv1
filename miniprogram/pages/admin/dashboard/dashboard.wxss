@@ -1,0 +1,83 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+
+.dh-title {
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.dh-logout {
+  font-size: 26rpx;
+  color: #e74c3c;
+  padding: 10rpx 20rpx;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-bottom: 40rpx;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 30rpx 24rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 10rpx rgba(0,0,0,0.05);
+}
+
+.stat-value {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #FF7A00;
+  margin-bottom: 8rpx;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.stat-warning .stat-value {
+  color: #f39c12;
+}
+
+.stat-danger .stat-value {
+  color: #e74c3c;
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 20rpx;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 16rpx;
+}
+
+.action-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 30rpx 20rpx;
+  text-align: center;
+  box-shadow: 0 2rpx 10rpx rgba(0,0,0,0.05);
+}
+
+.action-icon {
+  display: block;
+  font-size: 48rpx;
+  margin-bottom: 12rpx;
+}
+
+.action-text {
+  font-size: 24rpx;
+  color: #333;
+}

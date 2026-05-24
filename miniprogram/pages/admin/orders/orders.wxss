@@ -1,0 +1,90 @@
+.status-filter {
+  white-space: nowrap;
+  padding: 10rpx 0 20rpx;
+}
+
+.filter-item {
+  display: inline-block;
+  padding: 12rpx 28rpx;
+  margin-right: 16rpx;
+  background: #fff;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #666;
+  border: 2rpx solid #e0e0e0;
+}
+
+.filter-item.active {
+  background: #FF7A00;
+  color: #fff;
+  border-color: #FF7A00;
+}
+
+.order-card {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.04);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.order-customer {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.oc-name {
+  font-size: 28rpx;
+  font-weight: 500;
+}
+
+.oc-phone {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.order-status-badge .tag {
+  font-size: 22rpx;
+}
+
+.order-items {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.of-time {
+  font-size: 22rpx;
+  color: #ccc;
+}
+
+.of-amount {
+  font-size: 30rpx;
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}
